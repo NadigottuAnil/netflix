@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: content-service
+  datasource:
+    url: jdbc:mysql://localhost:3306/content_db
+    username: root
+    password: N@d!g57pqSql
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.MySQL8Dialect
+server:
+  port: 8081
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
